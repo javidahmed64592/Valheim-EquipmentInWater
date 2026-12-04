@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.1.1
+
+- The mod's safety net for game updates no longer wraps the game's item and prefab startup methods, which Jotunn tracks; doing so could drop the game to a few frames a second. Nothing changes in play.
+
 ## 1.1.0
 
 - **Safer after game updates:** if an update breaks the hide/show weapons key in water, only that part turns off and the log says which, in one line; you can still equip and use items while swimming. If equipping in water itself breaks, the whole mod turns off cleanly instead of throwing errors.
