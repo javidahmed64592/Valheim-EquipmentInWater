@@ -14,7 +14,7 @@ Using them still costs stamina as usual, and stamina doesn't regenerate while sw
 ## Configuration
 
 The settings are in `BepInEx/config/javidahmed64592.equipmentinwater.cfg`.
-The only one, `DisabledFeatures` under `[Debug]`, is for testing: it turns parts of the mod off by name. Leave it empty to play normally.
+The only one, `DisabledFeatures` under `[Debug]`, is for testing: it turns parts of the mod off by name. Leave it empty to play normally. It takes effect when the game restarts.
 
 ## Compatibility
 
