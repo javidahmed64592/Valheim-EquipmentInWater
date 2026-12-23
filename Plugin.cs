@@ -15,7 +15,7 @@ public class EquipmentInWaterPlugin : BaseUnityPlugin
 {
     public const string PluginGUID = "javidahmed64592.equipmentinwater";
     public const string PluginName = "Equipment In Water";
-    public const string PluginVersion = "1.1.2";
+    public const string PluginVersion = "1.1.3";
 
     private Harmony _harmony;
 
